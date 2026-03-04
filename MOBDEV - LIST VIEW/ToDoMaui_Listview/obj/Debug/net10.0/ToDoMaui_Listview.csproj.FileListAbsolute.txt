@@ -1,0 +1,5 @@
+D:\MOBDEV - LIST VIEW\ToDoMaui_Listview\obj\Debug\net10.0\ToDoMaui_Listview.csproj.AssemblyReference.cache
+D:\MOBDEV - LIST VIEW\ToDoMaui_Listview\obj\Debug\net10.0\ToDoMaui_Listview.GeneratedMSBuildEditorConfig.editorconfig
+D:\MOBDEV - LIST VIEW\ToDoMaui_Listview\obj\Debug\net10.0\ToDoMaui_Listview.AssemblyInfoInputs.cache
+D:\MOBDEV - LIST VIEW\ToDoMaui_Listview\obj\Debug\net10.0\ToDoMaui_Listview.AssemblyInfo.cs
+D:\MOBDEV - LIST VIEW\ToDoMaui_Listview\obj\Debug\net10.0\ToDoMaui_Listview.csproj.CoreCompileInputs.cache
